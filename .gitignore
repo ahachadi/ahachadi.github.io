@@ -1,0 +1,25 @@
+# dependencies
+/node_modules
+
+# Next.js output
+/.next
+/out
+/tsconfig.tsbuildinfo
+
+# test output
+/playwright-report
+/test-results
+
+# local environment
+.env*
+!.env.example
+
+# operating system and editors
+.DS_Store
+*.swp
+
+# generated QA captures
+/qa/screenshots/*.png
+!/qa/screenshots/.gitkeep
+/docs/qa/automated/
+/docs/qa/directors-cut/

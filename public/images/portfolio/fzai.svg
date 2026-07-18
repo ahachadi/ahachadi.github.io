@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 805.21 639.28">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #00d4ff;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g id="logo_White" data-name="logo White">
+    <polygon id="F" class="cls-2" points="449.32 .54 270.36 .54 0 639.28 111.65 639.28 216.73 392.77 386.04 392.77 433.5 281.02 263.79 281.02 334.94 112.29 401.5 112.29 449.32 .54"/>
+    <polygon id="Z" class="cls-2" points="469.47 0 422.18 112.3 526.16 112.3 302.87 638.19 526.13 638.19 573.31 526.44 461.58 526.44 685.11 0 469.47 0"/>
+    <polygon id="Arrow" class="cls-1" points="460.77 526.5 573.31 526.44 677.66 280.97 805.21 280.99 685.45 0 685.06 0 460.77 526.5"/>
+  </g>
+</svg>
